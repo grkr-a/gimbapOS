@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      margin: 0;                              /* 브라우저 기본 여백 제거 */
+      height: 100vh;                          /* 화면 높이를 100%로 고정 */
+      overflow: hidden;                       /* 화면을 넘치는 부분 숨기기 (스크롤 방지) */
+      background-image: url('BG.svg');        /* 배경 이미지 경로 */
+      background-size: cover;                 /* 화면 비율에 맞춰 꽉 채우기 */
+      background-position: center;            /* 이미지 중앙 정렬 */
+      background-repeat: no-repeat;           /* 이미지 반복 방지 */
+    }
+  </style>
+</head>
+<body>
+  <!-- 화면에 보이는 이미지는 body 태그 안에 넣어야 합니다 -->
+  <img src="pg.svg" alt="사진" style="width: 100%; height: auto; display: block;">
+</body>
+</html>

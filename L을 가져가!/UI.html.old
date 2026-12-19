@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      margin: 0;                              /* 브라우저 기본 여백 제거 */
+      min-height: 100vh;                      /* 화면 전체 높이 확보 */
+      background-image: url('BG.svg'); /* 이미지 경로 */
+      background-size: cover;                 /* 화면 비율에 맞춰 꽉 채우기 */
+      background-position: center;            /* 이미지 중앙 정렬 */
+      background-repeat: no-repeat;           /* 이미지 반복 방지 */
+      background-attachment: fixed;           /* 스크롤해도 배경 고정 (선택 사항) */
+    }
+  </style>
+  <img src="pg.svg" alt="사진" style="width: 100%; height: auto; display: block;">
+
+</head>
+<body>
+</body>
+</html>

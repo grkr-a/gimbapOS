@@ -1,0 +1,17 @@
+.apps {
+    display: flex;
+    gap: 2vw;
+    flex-wrap: wrap;
+}
+
+.apps a {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+}
+
+.apps img {
+    width: 2rem;
+    height: 2rem;
+}
